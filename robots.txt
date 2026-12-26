@@ -1,0 +1,35 @@
+# Great Wall Bags Marketplace — robots.txt
+# Public pages are open to search crawlers. Private, account and checkout
+# pages, and all dashboards, are closed.
+
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /settings
+Disallow: /cart
+Disallow: /wishlist
+Disallow: /checkout/
+Disallow: /order-history
+Disallow: /search
+Disallow: /login
+Disallow: /signup
+Disallow: /verify
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /pending-approval
+Disallow: /role-select
+Disallow: /role-gate/
+Disallow: /seller/
+Disallow: /supplier/
+Disallow: /manufacturer/
+Disallow: /developer/
+Disallow: /customizer
+Disallow: /studio/
+Disallow: /custom/
+Disallow: /subscription/
+Disallow: /store/
+Disallow: /product/*/edit
+Disallow: /api/
+
+# Sitemap location (update the host when the site goes live on its real domain)
+Sitemap: https://localhost:5173/sitemap.xml
